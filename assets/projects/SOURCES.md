@@ -10,9 +10,9 @@ Assets are local optimised JPEGs embedded directly into each SVG. No build-time 
 
 `pac-man.jpg`: gameplay capture extracted from page 31 of Bentheborg's public [project documentation](https://github.com/Bentheborg/AQA-A-Level-NEA-Pac-Man/blob/8268089bc8a0b6ac07fd8729bf2d811d241c4ad9/Pac-Man%20Documentation.pdf), image 84 in Poppler's extraction order. Reused for Bentheborg's own portfolio. The project's licence notes Pac-Man trademarks and third-party game artwork remain with their respective owners; no general asset relicensing is asserted here.
 
-## React Boilerplate — illustration
+## React Boilerplate — actual project capture
 
-`dev-workflow.jpg`: retained from Stage 1.6 and reused as the code-workflow placeholder. Photo by **Lukas** on [Unsplash](https://unsplash.com/photos/a-close-up-of-a-computer-screen-with-a-program-on-it-xIk9zUKjekQ). Original: https://images.unsplash.com/photo-1714846201670-1c5721196c7a . [Unsplash License](https://unsplash.com/license) permits download, modification and reuse, including commercial use; attribution appreciated. This is not a capture of the boilerplate.
+`react-boilerplate.jpg`: the NUI Hooks page of [fivem-react-boilerplate](https://github.com/Bentheborg/fivem-react-boilerplate), captured from its development server.
 
 ## LS Customs — actual product capture
 

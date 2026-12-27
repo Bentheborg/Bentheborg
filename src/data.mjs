@@ -22,7 +22,7 @@ export const projects = [
     url: 'https://github.com/Bentheborg/AQA-A-Level-NEA-Pac-Man',
   },
   {
-    id: 'react-boilerplate', title: 'React Boilerplate', image: 'dev-workflow.jpg', imageKind: 'illustration',
+    id: 'react-boilerplate', title: 'React Boilerplate', image: 'react-boilerplate.jpg', imageKind: 'project capture',
     description: 'Reusable FiveM React NUI. Multiple entry points. A practical starting point.',
     tags: ['React', 'TypeScript'], status: 'open', visibility: 'public',
     url: 'https://github.com/Bentheborg/fivem-react-boilerplate',
