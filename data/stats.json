@@ -1,0 +1,70 @@
+{
+  "github": {
+    "year": 2026,
+    "totalContributions": 15497,
+    "contributionsThisYear": 2875,
+    "stars": 4,
+    "repositories": 5,
+    "quarterly": [
+      {
+        "label": "Q1",
+        "contributions": 1239,
+        "incomplete": false
+      },
+      {
+        "label": "Q2",
+        "contributions": 252,
+        "incomplete": false
+      },
+      {
+        "label": "Q3",
+        "contributions": 1045,
+        "incomplete": false
+      },
+      {
+        "label": "Q4",
+        "contributions": 339,
+        "incomplete": true
+      }
+    ]
+  },
+  "streak": {
+    "currentStreak": 1,
+    "longestStreak": 459,
+    "secondLongestStreak": 175
+  },
+  "wakatime": {
+    "period": "Since May 30 2023",
+    "languages": [
+      {
+        "name": "Lua",
+        "percent": 50
+      },
+      {
+        "name": "TypeScript",
+        "percent": 13
+      },
+      {
+        "name": "C#",
+        "percent": 12
+      },
+      {
+        "name": "JavaScript",
+        "percent": 11
+      },
+      {
+        "name": "CSS",
+        "percent": 3
+      },
+      {
+        "name": "Python",
+        "percent": 2
+      }
+    ]
+  },
+  "youtube": {
+    "subscribers": "108",
+    "views": "659",
+    "age": "10 months ago"
+  }
+}

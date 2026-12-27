@@ -1,0 +1,12 @@
+{
+  "name": "bentheborg-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-stats.mjs",
+    "generate": "node src/generate.mjs --profile"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

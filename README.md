@@ -1,83 +1,27 @@
-<p align="center">
-  A CompSci student and developer. Currently pursuing a BSc in <b>Computer Science</b>, I enjoy building game & backend systems.
-</p>
+<picture><source media="(min-width: 601px) and (prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="./output/header.svg" /><source media="(min-width: 601px) and (prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="./output/light/header.svg" /><source media="(max-width: 600px) and (prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="./output/mobile/dark/header.svg" /><source media="(max-width: 600px) and (prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="./output/mobile/light/header.svg" /><source media="(min-width: 601px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./output/header-still.svg" /><source media="(min-width: 601px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./output/light/header-still.svg" /><source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./output/mobile/dark/header-still.svg" /><source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./output/mobile/light/header-still.svg" /><img src="./output/light/header.svg" width="100%" alt="Bentheborg — C++ · Game Systems · Lua" /></picture>
 
----
+## Currently
 
-<h2><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&amp;rid=giphy.gif" width="25"><b> Core Skills</b></h2>
-<br>
+Computer science student building a voxel engine in C++ and OpenGL, plus FiveM systems and tools.
 
-<p><strong>Languages</strong>:</p>
-<p>
-  <img src="https://img.shields.io/badge/Lua-0078d7.svg?style=for-the-badge&amp;logo=lua&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&amp;logo=sharp&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C.svg?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/Python-14354C.svg?style=for-the-badge&amp;logo=python&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&amp;logo=javascript&amp;logoColor=black">
-  <img src="https://img.shields.io/badge/TypeScript-0078d7.svg?style=for-the-badge&amp;logo=typescript&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&amp;logo=html5&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&amp;logo=css3&amp;logoColor=white">
-</p>
-
-<p><strong>Frameworks & Tools</strong>:</p>
-<p>
-  <img src="https://img.shields.io/badge/FiveM-FF7139.svg?style=for-the-badge&amp;logo=fivem&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/Node.js-5FA04E.svg?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/React-0078d7.svg?style=for-the-badge&amp;logo=react&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/OpenGL-5586A4.svg?style=for-the-badge&amp;logo=opengl&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">
-  <img src="https://img.shields.io/badge/Nginx-009639.svg?style=for-the-badge&amp;logo=nginx&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05033.svg?style=for-the-badge&amp;logo=git&amp;logoColor=white">
-  <img src="https://img.shields.io/badge/DigitalOcean-0078d7.svg?style=for-the-badge&amp;logo=digitalocean&amp;logoColor=white">
-</p>
-
----
-
-<h2><img src="https://media.giphy.com/media/atdrbH41uIL1Lepm1d/giphy.gif?cid=790b7611z0xowgjgn9nqm0p25mpb67r4ojcnhcska46a4jaj&amp;ep=v1_stickers_search&amp;rid=giphy.gif&amp;ct=s" width="35"><b> Current Status</b></h2>
-<br>
+## Featured Projects
 
 <p align="center">
-  <a href="https://discord.com/users/422444198835257363">
-    <img src="https://lanyard.cnrad.dev/api/422444198835257363?bg=0&amp;&amp;animated=true&amp;idleMessage=dev%20mode%20engaged&amp;borderRadius=15px&amp;hideDiscrim=false" alt="Discord Presence">
-  </a>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./output/projects/voxel-engine.svg" /><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./output/light/projects/voxel-engine.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./output/mobile/dark/projects/voxel-engine.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./output/mobile/light/projects/voxel-engine.svg" /><img src="./output/light/projects/voxel-engine.svg" width="276" alt="Voxel Engine — C++ / OpenGL voxel engine. Meshing, simulation and rendering optimisation." /></picture><a href="https://github.com/Bentheborg/AQA-A-Level-NEA-Pac-Man"><picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./output/projects/pac-man.svg" /><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./output/light/projects/pac-man.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./output/mobile/dark/projects/pac-man.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./output/mobile/light/projects/pac-man.svg" /><img src="./output/light/projects/pac-man.svg" width="276" alt="Pac-Man — Unity / C# recreation. Ghost AI and procedural level generation." /></picture></a><a href="https://github.com/Bentheborg/fivem-react-boilerplate"><picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./output/projects/react-boilerplate.svg" /><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./output/light/projects/react-boilerplate.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./output/mobile/dark/projects/react-boilerplate.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./output/mobile/light/projects/react-boilerplate.svg" /><img src="./output/light/projects/react-boilerplate.svg" width="276" alt="React Boilerplate — Reusable FiveM React NUI. Multiple entry points. A practical starting point." /></picture></a><a href="https://nodemods.tebex.io/package/7638655"><picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./output/projects/ls-customs.svg" /><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./output/light/projects/ls-customs.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./output/mobile/dark/projects/ls-customs.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./output/mobile/light/projects/ls-customs.svg" /><img src="./output/light/projects/ls-customs.svg" width="276" alt="LS Customs — Advanced FiveM vehicle customisation with multi-framework support." /></picture></a><a href="https://nodemods.tebex.io/package/6983844"><picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./output/projects/event-guard.svg" /><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./output/light/projects/event-guard.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./output/mobile/dark/projects/event-guard.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./output/mobile/light/projects/event-guard.svg" /><img src="./output/light/projects/event-guard.svg" width="276" alt="Event Guard — FiveM event protection. Validation, security and event monitoring." /></picture></a><a href="https://github.com/NodeMods/github-discord-commit-bot"><picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./output/projects/github-discord-bot.svg" /><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./output/light/projects/github-discord-bot.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./output/mobile/dark/projects/github-discord-bot.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./output/mobile/light/projects/github-discord-bot.svg" /><img src="./output/light/projects/github-discord-bot.svg" width="276" alt="GitHub Discord Bot — GitHub webhooks, delivered to Discord as structured TypeScript-powered embeds." /></picture></a>
 </p>
 
----
+## Tech Stack
 
-<h2><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> GitHub Stats</b></h2>
-<br>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./output/tech-stack.svg" /><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./output/light/tech-stack.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./output/mobile/dark/tech-stack.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./output/mobile/light/tech-stack.svg" /><img src="./output/light/tech-stack.svg" width="846" alt="C++, OpenGL, Lua, TypeScript, Linux, Git, Neovim, Docker" /></picture>
+
+## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats-bentheborgs-projects.vercel.app/api/wakatime?username=Bentheborg&amp;theme=transparent&amp;v=2&amp;langs_count=12&amp;layout=compact&amp;hide_border=true&amp;custom_title=Language%20Time:&amp;hide=other,ini,markdown,batchfile" alt="Bentheborg's Language Activity">
-  <img src="https://github-readme-stats-bentheborgs-projects.vercel.app/api/top-langs/?username=Bentheborg&layout=compact&theme=transparent&hide_border=true&size_weight=0.5&count_weight=0.5&langs_count=12&custom_title=Most%20Used%20Languages" alt="Bentheborg's GitHub Most Used">
-  <img src="https://github-readme-streak-stats-bentheborgs-projects.vercel.app//?user=bentheborg&amp;theme=transparent&amp;hide_border=true" alt="Bentheborg's GitHub commits">
-  <br>
-  <img src="https://komarev.com/ghpvc/?style=for-the-badge&amp;username=Bentheborg&amp;color=blue" alt="Bentheborg's Profile Views">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./output/activity/overview.svg" /><source media="(prefers-color-scheme: light)" srcset="./output/light/activity/overview.svg" /><img src="./output/light/activity/overview.svg" width="276" alt="GitHub overview — 2875 contributions in 2026" /></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./output/activity/streak.svg" /><source media="(prefers-color-scheme: light)" srcset="./output/light/activity/streak.svg" /><img src="./output/light/activity/streak.svg" width="276" alt="Contribution streak — current 1, longest 459 days" /></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./output/activity/languages.svg" /><source media="(prefers-color-scheme: light)" srcset="./output/light/activity/languages.svg" /><img src="./output/light/activity/languages.svg" width="276" alt="Languages, Since May 30 2023. Lua: 50%, TypeScript: 13%, C#: 12%, JavaScript: 11%, CSS: 3%, Python: 2%." /></picture>
 </p>
 
----
+## Socials
 
-<h2>Work</h2>
-
-<table>
-  <tr>
-    <td>&gt; BW a FiveM game Server based upon vRP framework</td>
-    <td>2021 - 2024</td>
-  </tr>
-  <tr>
-    <td>&gt; SNT a FiveM deathmatch based Server</td>
-    <td>2025 - 2026</td>
-  </tr>
-  <tr>
-    <td>&gt; <a href="https://nodemods.tebex.io/category/3059403">Event-Guard</a> a FiveM event protection system</td>
-    <td>2025</td>
-  </tr>
-  <tr>
-    <td>&gt; <a href="https://forum.cfx.re/t/free-throwable-items-item-throwable-system-for-your-server">Throwable Items</a> FiveM item throwing system for servers to use</td>
-    <td>2026</td>
-  </tr>
-  <tr>
-    <td>&gt; <a href="https://forum.cfx.re/t/ls-customs-advanced-vehicle-customisation-tuning-nitro-security-esx-qb-qbox-ox-vrp">Ls-Customs</a> a new take on vehicle customisation within FiveM</td>
-    <td>2026</td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://discord.com/users/422444198835257363"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-bentheborgs-projects.vercel.app/api/discord?theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-bentheborgs-projects.vercel.app/api/discord?theme=light" /><img src="https://github-readme-stats-bentheborgs-projects.vercel.app/api/discord?theme=light" width="276" alt="Discord — @bentheborg" /></picture></a><a href="https://www.youtube.com/@bentheborg"><picture><source media="(prefers-color-scheme: dark)" srcset="./output/socials/youtube.svg" /><source media="(prefers-color-scheme: light)" srcset="./output/light/socials/youtube.svg" /><img src="./output/light/socials/youtube.svg" width="276" alt="YouTube — @bentheborg, 108 subscribers" /></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./output/socials/linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset="./output/light/socials/linkedin.svg" /><img src="./output/light/socials/linkedin.svg" width="276" alt="LinkedIn — soon" /></picture>
+</p>
