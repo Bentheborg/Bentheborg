@@ -29,7 +29,7 @@
     ]
   },
   "streak": {
-    "currentStreak": 470,
+    "currentStreak": 0,
     "longestStreak": 470,
     "secondLongestStreak": 175
   },
@@ -64,7 +64,7 @@
   },
   "youtube": {
     "subscribers": "108",
-    "views": "664",
+    "views": "666",
     "age": "10 months ago"
   }
 }
