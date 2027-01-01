@@ -1,30 +1,30 @@
 {
   "github": {
-    "year": 2026,
+    "year": 2027,
     "totalContributions": 15510,
-    "contributionsThisYear": 2888,
+    "contributionsThisYear": 0,
     "stars": 4,
     "repositories": 5,
     "quarterly": [
       {
         "label": "Q1",
-        "contributions": 1239,
-        "incomplete": false
+        "contributions": 0,
+        "incomplete": true
       },
       {
         "label": "Q2",
-        "contributions": 252,
+        "contributions": 0,
         "incomplete": false
       },
       {
         "label": "Q3",
-        "contributions": 1045,
+        "contributions": 0,
         "incomplete": false
       },
       {
         "label": "Q4",
-        "contributions": 352,
-        "incomplete": true
+        "contributions": 0,
+        "incomplete": false
       }
     ]
   },
